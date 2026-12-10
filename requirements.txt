@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 fastapi
 uvicorn
 scikit-learn
@@ -6,12 +5,4 @@ pandas
 numpy
 joblib
 pydantic
-=======
-fastapi
-uvicorn
-scikit-learn ==1.9.1
-pandas
-numpy
-joblib
-pydantic
->>>>>>> 7348c8eccc9dc745bb83285ee1c2371ad060037f
+
