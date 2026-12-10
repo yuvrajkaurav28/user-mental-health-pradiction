@@ -3,7 +3,7 @@
    ========================================================= */
 
 /* ---------- Config ---------- */
-const API_BASE = 'http://127.0.0.1:8000';
+const API_BASE = 'https://user-mental-health-pradiction.onrender.com';
 const REQUEST_TIMEOUT_MS = 15000;
 
 // Score scale + theme ranges. Change these to match your model's real output range.
